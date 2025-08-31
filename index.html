@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Rana Ezat Abu-Elnaga - Academic CV</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">Dr. Rana Abu-Elnaga</div>
+            <ul class="nav-menu">
+                <li><a href="#header" class="nav-link">Home</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#appointments" class="nav-link">Career</a></li>
+                <li><a href="#publications" class="nav-link">Publications</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#development" class="nav-link">Development</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <header id="header" class="header-section">
+        <div class="container">
+            <div class="header-content">
+                <div class="profile-info">
+                    <div class="profile-avatar">
+                        <div class="avatar-placeholder">
+                            <span>RA</span>
+                        </div>
+                    </div>
+                    <div class="profile-details">
+                        <h1 class="profile-name">Dr. Rana Ezat Abu-Elnaga</h1>
+                        <h2 class="profile-title">Lecturer, Sociology Department – Faculty of Humanities, Al-Azhar University</h2>
+                        <p class="profile-summary">I'm an outstanding professor with experience in virtual sociology.</p>
+                    </div>
+                </div>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="contact-label">Phone:</span>
+                        <span class="contact-value">+20 1028728795</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">Email:</span>
+                        <span class="contact-value">ranaabuelnaga@azhar.edu.eg</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">Date of Birth:</span>
+                        <span class="contact-value">2 August 1985</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">Nationality:</span>
+                        <span class="contact-value">Egyptian</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">Marital Status:</span>
+                        <span class="contact-value">Married</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Education Section -->
+    <section id="education" class="education-section">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="timeline-container">
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-year">2021</div>
+                            <h3>Ph.D. in Sociology</h3>
+                            <p>Faculty of Humanities, Al-Azhar University</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-year">2016</div>
+                            <h3>Master of Arts in Sociology</h3>
+                            <p>Faculty of Humanities, Al-Azhar University</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-year">2006</div>
+                            <h3>Bachelor of Arts in Sociology</h3>
+                            <p>Faculty of Humanities, Al-Azhar University, Egypt</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Academic Appointments Section -->
+    <section id="appointments" class="appointments-section">
+        <div class="container">
+            <h2 class="section-title">Academic Appointments</h2>
+            <div class="career-chart-container">
+                <canvas id="careerChart"></canvas>
+            </div>
+            <div class="appointments-list">
+                <div class="appointment-card current">
+                    <div class="appointment-period">Feb 2021 – Present</div>
+                    <h3 class="appointment-title">Lecturer, Sociology Department</h3>
+                    <p class="appointment-institution">Faculty of Humanities, Al-Azhar University</p>
+                </div>
+                <div class="appointment-card">
+                    <div class="appointment-period">2016 – 2021</div>
+                    <h3 class="appointment-title">Assistant Lecturer, Sociology Department</h3>
+                    <p class="appointment-institution">Faculty of Humanities, Al-Azhar University</p>
+                </div>
+                <div class="appointment-card">
+                    <div class="appointment-period">2007 – 2016</div>
+                    <h3 class="appointment-title">Demonstrator, Sociology Department</h3>
+                    <p class="appointment-institution">Faculty of Humanities, Al-Azhar University</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Publications Section -->
+    <section id="publications" class="publications-section">
+        <div class="container">
+            <h2 class="section-title">Publications</h2>
+            <div class="publication-item">
+                <div class="publication-year">2024</div>
+                <div class="publication-content">
+                    <h3>The Social Imagination of Electronic Feminism on Facebook in Light of the Methodology of Digital Ethnomethodology</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research Projects Section -->
+    <section id="research" class="research-section">
+        <div class="container">
+            <h2 class="section-title">Research Projects</h2>
+            <div class="research-item card">
+                <div class="card__body">
+                    <h3>Romantic Relationships in the Digital Age: A Digital Ethnographic Study of Online Dating Pages (Facebook) as a Model</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-grid">
+                <div class="skills-category">
+                    <h3>General Skills</h3>
+                    <div class="general-skills">
+                        <div class="skill-tag">Technical writing</div>
+                        <div class="skill-tag">Advanced searching</div>
+                        <div class="skill-tag">Academic debate</div>
+                        <div class="skill-tag">Editing and proofreading</div>
+                    </div>
+                </div>
+                <div class="skills-category">
+                    <h3>Technical Skills</h3>
+                    <div class="technical-skills">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Microsoft Windows</span>
+                                <span class="skill-percentage">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="95"></div>
+                            </div>
+                            <p class="skill-details">Excellent at using PCs running Microsoft Windows XP, 7, 8, 8.1, 10</p>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Internet & Web Searching</span>
+                                <span class="skill-percentage">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="95"></div>
+                            </div>
+                            <p class="skill-details">Excellent at using the Internet and web searching</p>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Microsoft Word</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="90"></div>
+                            </div>
+                            <p class="skill-details">Good experience with Microsoft Word (via general course and self-training)</p>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Online Conference Management</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="90"></div>
+                            </div>
+                            <p class="skill-details">Excellent at organizing online conference meetings</p>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">ICDL</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="85"></div>
+                            </div>
+                            <p class="skill-details">Preparatory ICDL course</p>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">SPSS</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="85"></div>
+                            </div>
+                            <p class="skill-details">Excellent in using SPSS (Statistical Package for the Social Sciences)</p>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">NVivo</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="85"></div>
+                            </div>
+                            <p class="skill-details">Excellent in using NVivo (Qualitative Data Analysis Software)</p>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Microsoft Excel</span>
+                                <span class="skill-percentage">70%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="70"></div>
+                            </div>
+                            <p class="skill-details">Basic experience with Microsoft Excel (via general course and self-training)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Languages Section -->
+    <section id="languages" class="languages-section">
+        <div class="container">
+            <h2 class="section-title">Languages</h2>
+            <div class="languages-grid">
+                <div class="language-item">
+                    <div class="language-header">
+                        <span class="language-name">Arabic</span>
+                        <span class="language-level">Native</span>
+                    </div>
+                    <div class="language-bar">
+                        <div class="language-progress" data-width="100"></div>
+                    </div>
+                    <p class="language-details">Native speaker</p>
+                </div>
+                <div class="language-item">
+                    <div class="language-header">
+                        <span class="language-name">English</span>
+                        <span class="language-level">Very Good</span>
+                    </div>
+                    <div class="language-bar">
+                        <div class="language-progress" data-width="85"></div>
+                    </div>
+                    <p class="language-details">Very good reading, writing and verbal skills</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Development Section -->
+    <section id="development" class="development-section">
+        <div class="container">
+            <h2 class="section-title">Professional Development</h2>
+            <div class="development-grid">
+                <div class="development-item card">
+                    <div class="card__body">
+                        <h4>University of Minnesota</h4>
+                        <p>Social Epidemiology, including issues, theory, and methodology</p>
+                    </div>
+                </div>
+                <div class="development-item card">
+                    <div class="card__body">
+                        <h4>Center for Research and Social Studies (Cairo University)</h4>
+                        <p>Systematic Foundation in the Social Sciences</p>
+                    </div>
+                </div>
+                <div class="development-item card">
+                    <div class="card__body">
+                        <h4>Faculty of Humanities (Al-Azhar University – Dakahlia Branch)</h4>
+                        <p>A course on the Egyptian Knowledge Bank</p>
+                    </div>
+                </div>
+                <div class="development-item card">
+                    <div class="card__body">
+                        <h4>Center for Research and Social Studies (Cairo University)</h4>
+                        <p>Quantitative research in the social sciences</p>
+                    </div>
+                </div>
+                <div class="development-item card">
+                    <div class="card__body">
+                        <h4>Center for Research and Social Studies (Cairo University)</h4>
+                        <p>A qualitative curriculum course</p>
+                    </div>
+                </div>
+                <div class="development-item card">
+                    <div class="card__body">
+                        <h4>Arab Academy for Training Technology</h4>
+                        <p>English Language</p>
+                    </div>
+                </div>
+                <div class="development-item card">
+                    <div class="card__body">
+                        <h4>Center for Research and Social Studies (Cairo University)</h4>
+                        <p>Statistical analysis of quantitative data using SPSS software</p>
+                    </div>
+                </div>
+                <div class="development-item card">
+                    <div class="card__body">
+                        <h4>The National Authority for Quality Assurance and Accreditation</h4>
+                        <p>Strategic planning for higher education institutions – Al-Azhar</p>
+                    </div>
+                </div>
+                <div class="development-item card">
+                    <div class="card__body">
+                        <h4>The National Authority for Quality Assurance and Accreditation</h4>
+                        <p>Learning Outcomes and Curriculum Maps – Higher Education</p>
+                    </div>
+                </div>
+                <div class="development-item card">
+                    <div class="card__body">
+                        <h4>The National Authority for Quality Assurance and Accreditation</h4>
+                        <p>External review of higher education institutions</p>
+                    </div>
+                </div>
+                <div class="development-item card">
+                    <div class="card__body">
+                        <h4>The National Authority for Quality Assurance and Accreditation</h4>
+                        <p>Self-evaluation of higher education institutions</p>
+                    </div>
+                </div>
+                <div class="development-item card">
+                    <div class="card__body">
+                        <h4>The National Authority for Quality Assurance and Accreditation</h4>
+                        <p>Integrated packages for higher education institutions to qualify teams for preparing self-studies and accreditation files</p>
+                    </div>
+                </div>
+                <div class="development-item card">
+                    <div class="card__body">
+                        <h4>United Nations</h4>
+                        <p>ICDL</p>
+                    </div>
+                </div>
+                <div class="development-item card">
+                    <div class="card__body">
+                        <h4>Various</h4>
+                        <p>Enhancing Scientific Research Using Artificial Intelligence Techniques</p>
+                    </div>
+                </div>
+                <div class="development-item card">
+                    <div class="card__body">
+                        <h4>Various</h4>
+                        <p>Artificial Intelligence Tools in Scientific Research</p>
+                    </div>
+                </div>
+                <div class="development-item card">
+                    <div class="card__body">
+                        <h4>Various</h4>
+                        <p>Employing Artificial Intelligence Technology (Scobpot) in Scientific Research</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conferences & Workshops Section -->
+    <section id="conferences" class="conferences-section">
+        <div class="container">
+            <h2 class="section-title">Conferences & Workshops</h2>
+            <div class="conferences-list">
+                <div class="conference-item card">
+                    <div class="card__body">
+                        <div class="conference-date">29 January 2021</div>
+                        <h4>Reception Theory – a Vision and Method</h4>
+                        <p class="conference-platform">online platform (Zoom) - 2 hours</p>
+                    </div>
+                </div>
+                <div class="conference-item card">
+                    <div class="card__body">
+                        <div class="conference-date">3 February 2021</div>
+                        <h4>Research Hypotheses and Statistical Process</h4>
+                        <p class="conference-platform">online platform (Zoom) - 2 hours</p>
+                    </div>
+                </div>
+                <div class="conference-item card">
+                    <div class="card__body">
+                        <div class="conference-date">4 February 2021</div>
+                        <h4>Corporate Social Responsibility According to the Arab Islamic Thought</h4>
+                        <p class="conference-platform">online platform (Zoom) - 1 hour</p>
+                    </div>
+                </div>
+                <div class="conference-item card">
+                    <div class="card__body">
+                        <h4>Digital Humanities Successful Models: Management of Information and Professional Skills Institutions in the Library Sector</h4>
+                        <p class="conference-platform">Bibliotheca Alexandrina</p>
+                    </div>
+                </div>
+                <div class="conference-item card">
+                    <div class="card__body">
+                        <div class="conference-date">14/1/2021</div>
+                        <h4>Arab Impact Factor – Concept and Implementation Mechanisms</h4>
+                        <p class="conference-platform">Committee for Accreditation and Quality Assurance of Scientific Journals (Libya)</p>
+                    </div>
+                </div>
+                <div class="conference-item card">
+                    <div class="card__body">
+                        <div class="conference-date">13 January 2021</div>
+                        <h4>The Basis of Publishing in Scientific Journals between Necessity and Need</h4>
+                        <p class="conference-platform">online platform (Zoom) - 2 hours</p>
+                    </div>
+                </div>
+                <div class="conference-item card">
+                    <div class="card__body">
+                        <div class="conference-date">5 January 2021</div>
+                        <h4>Systematic Review and Meta-Analysis</h4>
+                        <p class="conference-platform">online platform (Zoom)</p>
+                    </div>
+                </div>
+                <div class="conference-item card">
+                    <div class="card__body">
+                        <div class="conference-date">11 January 2021</div>
+                        <h4>Scientific Research: From Design to Analysis</h4>
+                        <p class="conference-platform">online platform (Zoom)</p>
+                    </div>
+                </div>
+                <div class="conference-item card">
+                    <div class="card__body">
+                        <div class="conference-date">22 January 2021</div>
+                        <h4>Semiotics and Scientific Research (Method and Theory)</h4>
+                        <p class="conference-platform">online platform (Zoom) - 2 hours</p>
+                    </div>
+                </div>
+                <div class="conference-item card">
+                    <div class="card__body">
+                        <div class="conference-date">24 January 2021</div>
+                        <h4>Scientific Publishing in the International Journals (Practical Applications)</h4>
+                        <p class="conference-platform">online platform (Zoom) - 1 hour</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>
